@@ -1,0 +1,7 @@
+djangorestframework
+djangorestframework-simplejwt
+django
+load_dotenv
+mongoengine
+django-cors-headers
+requests

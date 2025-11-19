@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  min-height: 100vh;
+  background-color: #f7fafc;
+}
+
+.main-content {
+  min-height: calc(100vh - 60px);
+  padding-bottom: 40px;
+}
+
+/* Global utility classes */
+.loading, .error {
+  text-align: center;
+  padding: 50px 20px;
+  font-size: 18px;
+}
+
+.loading {
+  color: #2c5282;
+}
+
+.error {
+  color: #c53030;
+}
